@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Account Service",
+            "type": "python",
+            "request": "launch",
+            "program": "src/services/account_service/app.py",
+            "console": "integratedTerminal",
+            "env": {"PYTHONPATH": "${workspaceFolder}/src"}
+        }
+    ]
+}
